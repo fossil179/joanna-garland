@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:55:45+00:00",
+  "updatedAt": "2026-11-29T13:58:52+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -79,58 +79,6 @@
     }
   },
   "schedule": [
-    {
-      "id": "wta-2026-2056",
-      "tour": "WTA",
-      "name": "Open Angers Loire Tr\u00e9laz\u00e9",
-      "level": "WTA 125",
-      "city": "Angers",
-      "country": "FRA",
-      "surface": "Hard",
-      "indoor": true,
-      "start": "2026-11-30",
-      "end": "2026-12-06",
-      "phase": "upcoming",
-      "entryStatus": "M",
-      "seed": null,
-      "acceptancePosition": null,
-      "priority": null,
-      "note": "",
-      "eliminated": false,
-      "stillIn": true,
-      "nextRound": null,
-      "nextMatch": null,
-      "liveMatches": [],
-      "historyId": null,
-      "url": "https://www.wtatennis.com/tournaments/2056/open-angers-loire-tr-laz/2026"
-    },
-    {
-      "id": "itf-w-itf-aus-2026-013",
-      "tour": "ITF",
-      "name": "W75 Playford",
-      "level": "W75",
-      "city": "",
-      "country": "AUS",
-      "surface": "Hard",
-      "indoor": false,
-      "start": "2026-11-23",
-      "end": "2026-11-29",
-      "datesLabel": "23 Nov to 29 Nov 2026",
-      "phase": "withdrawn",
-      "entryStatus": "Withdrawn",
-      "seed": null,
-      "acceptancePosition": 81,
-      "priority": 1,
-      "note": "W 07 Nov 2026",
-      "wtaRankAtEntry": 196,
-      "eliminated": false,
-      "stillIn": false,
-      "nextRound": null,
-      "nextMatch": null,
-      "liveMatches": [],
-      "historyId": null,
-      "url": "https://www.world.tennis/en/tournament/w75-playford/aus/2026/w-itf-aus-2026-013/"
-    },
     {
       "id": "itf-w-itf-ita-2026-031",
       "tour": "ITF",
@@ -305,7 +253,7 @@
           "retirement": false,
           "order": 1,
           "videos": [],
-          "videosChecked": "2026-11-28"
+          "videosChecked": "2026-11-29"
         },
         {
           "round": "R16",
@@ -321,7 +269,7 @@
           "retirement": false,
           "order": 2,
           "videos": [],
-          "videosChecked": "2026-11-28"
+          "videosChecked": "2026-11-29"
         },
         {
           "round": "QF",
