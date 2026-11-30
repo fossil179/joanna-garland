@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:58:52+00:00",
+  "updatedAt": "2026-11-30T16:37:13+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -9,10 +9,10 @@
     "handed": "Right-handed",
     "wtaId": 326512,
     "itfId": "800446517",
-    "ranking": 136,
+    "ranking": 137,
     "points": 569,
-    "movement": 16,
-    "rankedAt": "2026-11-23",
+    "movement": -1,
+    "rankedAt": "2026-11-30",
     "tournamentsPlayed": 19,
     "links": {
       "wta": "https://www.wtatennis.com/players/326512/joanna-garland",
@@ -253,7 +253,7 @@
           "retirement": false,
           "order": 1,
           "videos": [],
-          "videosChecked": "2026-11-29"
+          "videosChecked": "2026-11-30"
         },
         {
           "round": "R16",
@@ -269,7 +269,7 @@
           "retirement": false,
           "order": 2,
           "videos": [],
-          "videosChecked": "2026-11-29"
+          "videosChecked": "2026-11-30"
         },
         {
           "round": "QF",
@@ -10622,7 +10622,7 @@
     }
   ],
   "coverage": {
-    "wtaTournamentsChecked": 37,
+    "wtaTournamentsChecked": 27,
     "lookaheadDays": 140,
     "matchCount": 449
   },
