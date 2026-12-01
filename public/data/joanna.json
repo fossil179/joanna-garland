@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:37:13+00:00",
+  "updatedAt": "2026-12-01T23:29:47+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -79,6 +79,31 @@
     }
   },
   "schedule": [
+    {
+      "id": "wta-2026-1072",
+      "tour": "WTA",
+      "name": "Open BLS de Limoges",
+      "level": "WTA 125",
+      "city": "Limoges",
+      "country": "FRA",
+      "surface": "Hard",
+      "indoor": true,
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "phase": "upcoming",
+      "entryStatus": "M",
+      "seed": null,
+      "acceptancePosition": null,
+      "priority": null,
+      "note": "",
+      "eliminated": false,
+      "stillIn": true,
+      "nextRound": null,
+      "nextMatch": null,
+      "liveMatches": [],
+      "historyId": null,
+      "url": "https://www.wtatennis.com/tournaments/1072/open-bls-de-limoges/2026"
+    },
     {
       "id": "itf-w-itf-ita-2026-031",
       "tour": "ITF",
@@ -10622,7 +10647,7 @@
     }
   ],
   "coverage": {
-    "wtaTournamentsChecked": 27,
+    "wtaTournamentsChecked": 37,
     "lookaheadDays": 140,
     "matchCount": 449
   },
