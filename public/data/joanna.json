@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:38:53+00:00",
+  "updatedAt": "2026-12-04T05:45:54+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -243,6 +243,12 @@
       "url": "https://www.prokerala.com/news/articles/a1815449.html",
       "source": "prokerala.com",
       "published": "2026-09-22"
+    },
+    {
+      "title": "Million - dollar 1 Point Slam set to return to Aussie Open",
+      "url": "http://europe.chinadaily.com.cn/a/202608/06/WS6a73d59ea310986e2b4692e2.html",
+      "source": "europe.chinadaily.com.cn",
+      "published": "2026-08-06"
     }
   ],
   "tournaments": [
