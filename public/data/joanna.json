@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:12:25+00:00",
+  "updatedAt": "2026-12-07T16:42:03+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -9,10 +9,10 @@
     "handed": "Right-handed",
     "wtaId": 326512,
     "itfId": "800446517",
-    "ranking": 137,
+    "ranking": 138,
     "points": 569,
     "movement": -1,
-    "rankedAt": "2026-11-30",
+    "rankedAt": "2026-12-07",
     "tournamentsPlayed": 19,
     "links": {
       "wta": "https://www.wtatennis.com/players/326512/joanna-garland",
@@ -103,33 +103,6 @@
       "liveMatches": [],
       "historyId": null,
       "url": "https://www.wtatennis.com/tournaments/1072/open-bls-de-limoges/2026"
-    },
-    {
-      "id": "itf-w-itf-ita-2026-031",
-      "tour": "ITF",
-      "name": "W50 Selva Gardena",
-      "level": "W50",
-      "city": "",
-      "country": "ITA",
-      "surface": "Hard",
-      "indoor": true,
-      "start": "2026-11-30",
-      "end": "2026-12-06",
-      "datesLabel": "30 Nov to 06 Dec 2026",
-      "phase": "withdrawn",
-      "entryStatus": "Withdrawn",
-      "seed": null,
-      "acceptancePosition": 29,
-      "priority": 1,
-      "note": "W 02 Nov 2026",
-      "wtaRankAtEntry": null,
-      "eliminated": false,
-      "stillIn": false,
-      "nextRound": null,
-      "nextMatch": null,
-      "liveMatches": [],
-      "historyId": null,
-      "url": "https://www.world.tennis/en/tournament/w50-selva-gardena/ita/2026/w-itf-ita-2026-031/"
     },
     {
       "id": "itf-w-itf-egy-2026-037",
@@ -10647,11 +10620,13 @@
     }
   ],
   "coverage": {
-    "wtaTournamentsChecked": 37,
+    "wtaTournamentsChecked": 35,
     "lookaheadDays": 140,
     "matchCount": 449
   },
-  "warnings": [],
+  "warnings": [
+    "News articles could not be refreshed. The list is from the last successful check."
+  ],
   "notes": [
     "ITF entries are acceptance-list spots. Priority 1 is her first-choice tournament that week. A direct acceptance can still change if players withdraw before the freeze.",
     "WTA entry lists are published tournament by tournament. This check covers WTA and WTA 125 events through the next few months, and only lists an event once her name is on it.",
