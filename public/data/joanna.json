@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:42:03+00:00",
+  "updatedAt": "2026-12-08T16:15:24+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -10620,7 +10620,7 @@
     }
   ],
   "coverage": {
-    "wtaTournamentsChecked": 35,
+    "wtaTournamentsChecked": 36,
     "lookaheadDays": 140,
     "matchCount": 449
   },
