@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:44:28+00:00",
+  "updatedAt": "2026-12-14T21:59:54+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -26,20 +26,20 @@
   "summary": {
     "season": 2026,
     "seasonRecord": {
-      "wins": 31,
+      "wins": 32,
       "losses": 15,
       "titles": 4,
-      "played": 19
+      "played": 20
     },
     "careerRecord": {
-      "wins": 303,
+      "wins": 304,
       "losses": 141,
       "titles": 20,
-      "played": 158
+      "played": 159
     },
     "seasonSurfaces": {
       "Hard": {
-        "wins": 28,
+        "wins": 29,
         "losses": 9
       },
       "Grass": {
@@ -52,6 +52,10 @@
       }
     },
     "seasonLevels": {
+      "WTA 125": {
+        "wins": 6,
+        "losses": 2
+      },
       "ITF": {
         "wins": 16,
         "losses": 3
@@ -67,10 +71,6 @@
       "Grand Slam": {
         "wins": 3,
         "losses": 4
-      },
-      "WTA 125": {
-        "wins": 5,
-        "losses": 2
       },
       "WTA 1000": {
         "wins": 0,
@@ -90,7 +90,7 @@
       "indoor": true,
       "start": "2026-12-14",
       "end": "2026-12-20",
-      "phase": "upcoming",
+      "phase": "now",
       "entryStatus": "Main draw",
       "seed": "8",
       "acceptancePosition": null,
@@ -98,9 +98,24 @@
       "note": "",
       "eliminated": false,
       "stillIn": true,
-      "nextRound": null,
+      "nextRound": "Round of 16",
       "nextMatch": null,
-      "liveMatches": [],
+      "liveMatches": [
+        {
+          "round": "R32",
+          "roundLabel": "Round of 32",
+          "qualifying": false,
+          "opponent": "Lucie Nguyen Tan",
+          "opponentCountry": "FRA",
+          "score": "6-1,6-1",
+          "won": true,
+          "state": "F",
+          "order": 1,
+          "stamp": "2026-12-14T13:48:43.49+00:00",
+          "date": "2026-12-14",
+          "matchId": "LS024"
+        }
+      ],
       "historyId": null,
       "url": "https://www.wtatennis.com/tournaments/1072/open-bls-de-limoges/2026"
     },
@@ -165,6 +180,42 @@
     }
   ],
   "tournaments": [
+    {
+      "id": "2026-1072",
+      "year": 2026,
+      "name": "Open BLS de Limoges",
+      "level": "WTA 125",
+      "surface": "Hard",
+      "indoor": true,
+      "city": "Limoges",
+      "country": "FRA",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "wins": 1,
+      "losses": 0,
+      "outcome": "In the round of 16",
+      "champion": false,
+      "inProgress": true,
+      "url": "https://www.wtatennis.com/tournaments/1072/open-bls-de-limoges/2026",
+      "matches": [
+        {
+          "round": "R32",
+          "roundLabel": "Round of 32",
+          "qualifying": false,
+          "opponent": "Lucie Nguyen Tan",
+          "opponentCountry": "FRA",
+          "opponentRank": null,
+          "score": "6-1,6-1",
+          "won": true,
+          "date": "2026-12-14",
+          "matchId": "LS024",
+          "retirement": false,
+          "order": 1,
+          "videos": [],
+          "videosChecked": "2026-12-14"
+        }
+      ]
+    },
     {
       "id": "2026-5005",
       "year": 2026,
@@ -10570,7 +10621,9 @@
     "lookaheadDays": 140,
     "matchCount": 449
   },
-  "warnings": [],
+  "warnings": [
+    "News articles could not be refreshed. The list is from the last successful check."
+  ],
   "notes": [
     "ITF entries are acceptance-list spots. Priority 1 is her first-choice tournament that week. A direct acceptance can still change if players withdraw before the freeze.",
     "WTA entry lists are published tournament by tournament. This check covers WTA and WTA 125 events through the next few months, and only lists an event once her name is on it.",
