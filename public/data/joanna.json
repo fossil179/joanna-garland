@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:56:40+00:00",
+  "updatedAt": "2026-12-16T15:49:29+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -118,6 +118,31 @@
       ],
       "historyId": null,
       "url": "https://www.wtatennis.com/tournaments/1072/open-bls-de-limoges/2026"
+    },
+    {
+      "id": "wta-2027-2096",
+      "tour": "WTA",
+      "name": "Workday Canberra International",
+      "level": "WTA 125",
+      "city": "Canberra",
+      "country": "AUS",
+      "surface": "Hard",
+      "indoor": false,
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "phase": "upcoming",
+      "entryStatus": "Qualifying",
+      "seed": null,
+      "acceptancePosition": null,
+      "priority": null,
+      "note": "",
+      "eliminated": false,
+      "stillIn": true,
+      "nextRound": null,
+      "nextMatch": null,
+      "liveMatches": [],
+      "historyId": null,
+      "url": "https://www.wtatennis.com/tournaments/2096/workday-canberra-international/2027"
     },
     {
       "id": "itf-w-itf-nzl-2026-003",
