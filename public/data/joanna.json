@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:59:54+00:00",
+  "updatedAt": "2026-12-16T00:56:40+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -212,7 +212,7 @@
           "retirement": false,
           "order": 1,
           "videos": [],
-          "videosChecked": "2026-12-14"
+          "videosChecked": "2026-12-16"
         }
       ]
     },
@@ -10617,7 +10617,7 @@
     }
   ],
   "coverage": {
-    "wtaTournamentsChecked": 36,
+    "wtaTournamentsChecked": 37,
     "lookaheadDays": 140,
     "matchCount": 449
   },
