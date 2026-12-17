@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:49:29+00:00",
+  "updatedAt": "2026-12-17T11:28:26+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -26,20 +26,20 @@
   "summary": {
     "season": 2026,
     "seasonRecord": {
-      "wins": 32,
+      "wins": 33,
       "losses": 15,
       "titles": 4,
       "played": 20
     },
     "careerRecord": {
-      "wins": 304,
+      "wins": 305,
       "losses": 141,
       "titles": 20,
       "played": 159
     },
     "seasonSurfaces": {
       "Hard": {
-        "wins": 29,
+        "wins": 30,
         "losses": 9
       },
       "Grass": {
@@ -53,7 +53,7 @@
     },
     "seasonLevels": {
       "WTA 125": {
-        "wins": 6,
+        "wins": 7,
         "losses": 2
       },
       "ITF": {
@@ -98,7 +98,7 @@
       "note": "",
       "eliminated": false,
       "stillIn": true,
-      "nextRound": "Round of 16",
+      "nextRound": "Quarterfinal",
       "nextMatch": null,
       "liveMatches": [
         {
@@ -114,6 +114,20 @@
           "stamp": "2026-12-14T13:48:43.49+00:00",
           "date": "2026-12-14",
           "matchId": "LS024"
+        },
+        {
+          "round": "R16",
+          "roundLabel": "Round of 16",
+          "qualifying": false,
+          "opponent": "Ekaterine Gorgodze",
+          "opponentCountry": "GEO",
+          "score": "6-3,7-5",
+          "won": true,
+          "state": "F",
+          "order": 2,
+          "stamp": "2026-12-17T08:48:36.51+00:00",
+          "date": "2026-12-17",
+          "matchId": "LS012"
         }
       ],
       "historyId": null,
@@ -216,9 +230,9 @@
       "country": "FRA",
       "start": "2026-12-14",
       "end": "2026-12-20",
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "outcome": "In the round of 16",
+      "outcome": "In the quarterfinal",
       "champion": false,
       "inProgress": true,
       "url": "https://www.wtatennis.com/tournaments/1072/open-bls-de-limoges/2026",
@@ -237,7 +251,23 @@
           "retirement": false,
           "order": 1,
           "videos": [],
-          "videosChecked": "2026-12-16"
+          "videosChecked": "2026-12-17"
+        },
+        {
+          "round": "R16",
+          "roundLabel": "Round of 16",
+          "qualifying": false,
+          "opponent": "Ekaterine Gorgodze",
+          "opponentCountry": "GEO",
+          "opponentRank": null,
+          "score": "6-3,7-5",
+          "won": true,
+          "date": "2026-12-17",
+          "matchId": "LS012",
+          "retirement": false,
+          "order": 2,
+          "videos": [],
+          "videosChecked": "2026-12-17"
         }
       ]
     },
