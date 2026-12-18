@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:28:26+00:00",
+  "updatedAt": "2026-12-18T10:57:25+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -127,7 +127,15 @@
           "order": 2,
           "stamp": "2026-12-17T08:48:36.51+00:00",
           "date": "2026-12-17",
-          "matchId": "LS012"
+          "matchId": "LS012",
+          "videos": [
+            {
+              "id": "isr0M3lo1CI",
+              "title": "(LIVE) Joanna Garland vs Ekaterine Gorgodze - Limoges WTA 2026 (R2)",
+              "kind": "full",
+              "channel": "Lispa92"
+            }
+          ]
         }
       ],
       "historyId": null,
@@ -251,7 +259,7 @@
           "retirement": false,
           "order": 1,
           "videos": [],
-          "videosChecked": "2026-12-17"
+          "videosChecked": "2026-12-18"
         },
         {
           "round": "R16",
@@ -266,8 +274,15 @@
           "matchId": "LS012",
           "retirement": false,
           "order": 2,
-          "videos": [],
-          "videosChecked": "2026-12-17"
+          "videos": [
+            {
+              "id": "isr0M3lo1CI",
+              "title": "(LIVE) Joanna Garland vs Ekaterine Gorgodze - Limoges WTA 2026 (R2)",
+              "kind": "full",
+              "channel": "Lispa92"
+            }
+          ],
+          "videosChecked": "2026-12-18"
         }
       ]
     },
