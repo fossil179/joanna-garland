@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:38:42+00:00",
+  "updatedAt": "2026-12-22T12:27:18+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -117,18 +117,6 @@
       "url": "http://www.leadertelegram.com/news/nation-world/alex-eala-didnt-take-lightly-decision-to-play-asian-games-over-china-open/article_6d77c13e-3f2f-5dd8-8538-460ff2ea3062.html",
       "source": "leadertelegram.com",
       "published": "2026-09-29"
-    },
-    {
-      "title": "Eala blasts into Asian Games quarters in just 55 minutes - Blueprint Newspapers Limited",
-      "url": "https://blueprint.ng/eala-blasts-into-asian-games-quarters-in-just-55-minutes/",
-      "source": "blueprint.ng",
-      "published": "2026-09-28"
-    },
-    {
-      "title": "Eala blasts into Asian Games quarters in just 55 minutes | The Peninsula Qatar",
-      "url": "http://thepeninsulaqatar.com/article/28/09/2026/eala-blasts-into-asian-games-quarters-in-just-55-minutes",
-      "source": "thepeninsulaqatar.com",
-      "published": "2026-09-28"
     }
   ],
   "tournaments": [
@@ -164,7 +152,7 @@
           "retirement": false,
           "order": 1,
           "videos": [],
-          "videosChecked": "2026-12-21"
+          "videosChecked": "2026-12-22"
         },
         {
           "round": "R16",
@@ -203,7 +191,7 @@
           "retirement": false,
           "order": 3,
           "videos": [],
-          "videosChecked": "2026-12-21"
+          "videosChecked": "2026-12-22"
         },
         {
           "round": "SF",
