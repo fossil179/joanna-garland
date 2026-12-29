@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:56:55+00:00",
+  "updatedAt": "2026-12-29T13:19:58+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -111,12 +111,6 @@
       "url": "https://www.abc.net.au/news/2026-10-08/australian-open-1-point-slam-alcaraz-sinner-osaka-gauff/107243436",
       "source": "abc.net.au",
       "published": "2026-10-08"
-    },
-    {
-      "title": "Alex Eala didnt take lightly decision to play Asian Games over China Open",
-      "url": "http://www.leadertelegram.com/news/nation-world/alex-eala-didnt-take-lightly-decision-to-play-asian-games-over-china-open/article_6d77c13e-3f2f-5dd8-8538-460ff2ea3062.html",
-      "source": "leadertelegram.com",
-      "published": "2026-09-29"
     }
   ],
   "tournaments": [
@@ -191,7 +185,7 @@
           "retirement": false,
           "order": 3,
           "videos": [],
-          "videosChecked": "2026-12-28"
+          "videosChecked": "2026-12-29"
         },
         {
           "round": "SF",
@@ -10646,9 +10640,7 @@
     "lookaheadDays": 140,
     "matchCount": 454
   },
-  "warnings": [
-    "News articles could not be refreshed. The list is from the last successful check."
-  ],
+  "warnings": [],
   "notes": [
     "ITF entries are acceptance-list spots. Priority 1 is her first-choice tournament that week. A direct acceptance can still change if players withdraw before the freeze.",
     "WTA entry lists are published tournament by tournament. This check covers WTA and WTA 125 events through the next few months, and only lists an event once her name is on it.",
