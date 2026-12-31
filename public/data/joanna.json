@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:35:43+00:00",
+  "updatedAt": "2026-12-31T12:54:12+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -185,7 +185,7 @@
           "retirement": false,
           "order": 3,
           "videos": [],
-          "videosChecked": "2026-12-30"
+          "videosChecked": "2026-12-31"
         },
         {
           "round": "SF",
@@ -10640,7 +10640,9 @@
     "lookaheadDays": 140,
     "matchCount": 454
   },
-  "warnings": [],
+  "warnings": [
+    "News articles could not be refreshed. The list is from the last successful check."
+  ],
   "notes": [
     "ITF entries are acceptance-list spots. Priority 1 is her first-choice tournament that week. A direct acceptance can still change if players withdraw before the freeze.",
     "WTA entry lists are published tournament by tournament. This check covers WTA and WTA 125 events through the next few months, and only lists an event once her name is on it.",
