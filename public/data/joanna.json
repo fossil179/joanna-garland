@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:54:12+00:00",
+  "updatedAt": "2027-01-01T13:26:33+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -24,12 +24,12 @@
     }
   },
   "summary": {
-    "season": 2026,
+    "season": 2027,
     "seasonRecord": {
-      "wins": 35,
-      "losses": 16,
-      "titles": 4,
-      "played": 20
+      "wins": 0,
+      "losses": 0,
+      "titles": 0,
+      "played": 0
     },
     "careerRecord": {
       "wins": 307,
@@ -37,46 +37,8 @@
       "titles": 20,
       "played": 159
     },
-    "seasonSurfaces": {
-      "Hard": {
-        "wins": 32,
-        "losses": 10
-      },
-      "Grass": {
-        "wins": 2,
-        "losses": 3
-      },
-      "Clay": {
-        "wins": 1,
-        "losses": 3
-      }
-    },
-    "seasonLevels": {
-      "WTA 125": {
-        "wins": 9,
-        "losses": 3
-      },
-      "ITF": {
-        "wins": 16,
-        "losses": 3
-      },
-      "WTA 250": {
-        "wins": 4,
-        "losses": 4
-      },
-      "WTA 500": {
-        "wins": 3,
-        "losses": 1
-      },
-      "Grand Slam": {
-        "wins": 3,
-        "losses": 4
-      },
-      "WTA 1000": {
-        "wins": 0,
-        "losses": 1
-      }
-    }
+    "seasonSurfaces": {},
+    "seasonLevels": {}
   },
   "schedule": [
     {
@@ -185,7 +147,7 @@
           "retirement": false,
           "order": 3,
           "videos": [],
-          "videosChecked": "2026-12-31"
+          "videosChecked": "2027-01-01"
         },
         {
           "round": "SF",
