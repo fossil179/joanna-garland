@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:26:33+00:00",
+  "updatedAt": "2027-01-02T11:58:33+00:00",
   "player": {
     "name": "Joanna Garland",
     "country": "TPE",
@@ -53,8 +53,8 @@
       "start": "2027-01-04",
       "end": "2027-01-09",
       "phase": "upcoming",
-      "entryStatus": "Qualifying",
-      "seed": null,
+      "entryStatus": "Main draw",
+      "seed": "1",
       "acceptancePosition": null,
       "priority": null,
       "note": "",
